@@ -20,7 +20,6 @@ jobs:
 
       - name: Check new releases
         env:
-          AR_WEBHOOK_UPDATES: ${{ secrets.AR_WEBHOOK_UPDATES }}
           EN_WEBHOOK_UPDATES: ${{ secrets.EN_WEBHOOK_UPDATES }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/check_releases.py
